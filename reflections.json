@@ -1,6 +1,65 @@
 {
  "items": [
   {
+   "date": "2026-11-29",
+   "ayah": "51:19",
+   "title_en": "UN agencies warn hunger will worsen in 16 countries over the next six months",
+   "title_fr": "Des agences de l'ONU alertent : la faim va s'aggraver dans 16 pays d'ici six mois",
+   "title_ar": "وكالات أممية تحذّر من تفاقم الجوع في 16 دولة خلال الأشهر الستة المقبلة",
+   "summary_en": "On Friday, the UN food agencies FAO and WFP warned in their Hunger Hotspots report that hunger is expected to worsen in 16 countries over the next six months, with Sudan, Yemen, South Sudan, Somalia and northern Nigeria of highest concern. They point to conflict, soaring fuel costs and steep aid cuts. In Yemen, 1.8 million people in the areas assessed face emergency levels of hunger, up from 1.6 million.",
+   "summary_fr": "Vendredi, la FAO et le PAM, agences alimentaires de l'ONU, ont averti dans leur rapport « Hunger Hotspots » que la faim devrait s'aggraver dans 16 pays au cours des six prochains mois ; le Soudan, le Yémen, le Soudan du Sud, la Somalie et le nord du Nigeria sont les plus préoccupants. Elles citent les conflits, la flambée des prix du carburant et de fortes baisses de l'aide. Au Yémen, 1,8 million de personnes dans les zones évaluées font face à une faim d'urgence, contre 1,6 million auparavant.",
+   "summary_ar": "حذّرت منظمة الأغذية والزراعة وبرنامج الأغذية العالمي التابعان للأمم المتحدة، يوم الجمعة، في تقريرهما عن «بؤر الجوع»، من أن الجوع يُتوقَّع أن يتفاقم في 16 دولة خلال الأشهر الستة المقبلة، وأن أشدّها إثارةً للقلق السودان واليمن وجنوب السودان والصومال وشمال نيجيريا. وعزا التقرير ذلك إلى النزاعات وارتفاع أسعار الوقود الحاد والتراجع الكبير في المساعدات. وفي اليمن يواجه 1.8 مليون شخص في المناطق التي شملها التقييم مستويات طارئة من الجوع، بعد أن كانوا 1.6 مليون.",
+   "why_en": "This ayah describes the mindful who do good. Al-Mukhtasar explains that in their wealth is a right for the beggar, and for the one who does not ask out of shyness, and so people deprive him of charity. The ayah is not about this report. It raises a question for each of us: do I see, in what I have, a right that belongs to people in need, including those who never ask?",
+   "why_fr": "Ce verset décrit les pieux qui font le bien. Selon Al-Mukhtasar, ils prélevaient volontairement de leurs biens pour les mendiants et pour d'autres nécessiteux qui ne mendient pas, privés de subsistance pour une raison quelconque. Ce verset ne parle pas de ce rapport. Il pose une question à chacun : vois-je, dans ce que je possède, un droit qui revient à ceux qui sont dans le besoin, même à ceux qui ne demandent rien ?",
+   "why_ar": "تصف الآية المتقين المحسنين بأن ﴿وَفِيٓ أَمۡوَٰلِهِمۡ حَقّٞ لِّلسَّآئِلِ وَٱلۡمَحۡرُومِ﴾، ويبيّن المختصر أن هذا الحق «يتطوّعون به» «للسائل من الناس، وللذي لا يسألهم، ممن حرم الرزق لأي سبب كان». والآية لا تتحدث عن هذا التقرير، لكنها تثير سؤالًا لكل واحد منا: هل أرى فيما أملك حقًّا لأهل الحاجة، حتى لمن لا يسأل؟",
+   "prompts_en": [
+    "When did I last share something I truly needed or valued, rather than only what I had left over?",
+    "Who around me might be in need but too shy to ask, and how could I notice them without embarrassing them?",
+    "How does it change the way I spend and waste food when I remember that what I have is a trust from Allah?"
+   ],
+   "prompts_fr": [
+    "Quand ai-je partagé pour la dernière fois quelque chose dont j'avais vraiment besoin, et pas seulement mon superflu ?",
+    "Qui, autour de moi, est peut-être dans le besoin mais trop pudique pour demander, et comment le remarquer sans le gêner ?",
+    "Qu'est-ce que cela change à ma façon de dépenser et de gaspiller la nourriture, si je me rappelle que ce que j'ai est un dépôt confié par Allah ?"
+   ],
+   "prompts_ar": [
+    "متى شاركتُ آخر مرة شيئًا كنت أحتاجه أو أحبّه حقًّا، لا ما فاض عني فقط؟",
+    "مَن حولي قد يكون محتاجًا لكن الحياء يمنعه من السؤال، وكيف أنتبه إليه دون أن أحرجه؟",
+    "كيف تتغير طريقتي في الإنفاق وفي إهدار الطعام حين أتذكّر أن ما بين يديّ أمانة من الله؟"
+   ],
+   "step_en": "Read Surah Adh-Dhariyat 51:15-19, make du'a for all who are hungry today, and quietly give food or money to someone in need.",
+   "step_fr": "Lisez les versets 51:15-19 de la sourate Adh-Dhariyat, invoquez Allah pour tous ceux qui ont faim aujourd'hui, et donnez discrètement de la nourriture ou de l'argent à une personne dans le besoin.",
+   "step_ar": "قراءة الآيات 15-19 من سورة الذاريات، والدعاء لكل جائع اليوم، ثم التصدّق سرًّا بطعام أو مال على محتاج.",
+   "title_eg": "وكالات الأمم المتحدة بتحذّر: الجوع هيزيد في 16 دولة في الست شهور الجايين",
+   "summary_eg": "يوم الجمعة، منظمة الأغذية والزراعة وبرنامج الأغذية العالمي التابعين للأمم المتحدة حذّروا في تقريرهم عن «بؤر الجوع» إن الجوع متوقع يزيد في 16 دولة في الست شهور الجايين، وأكتر الأماكن اللي تقلق: السودان واليمن وجنوب السودان والصومال وشمال نيجيريا. وقالوا إن السبب النزاعات وغلو أسعار الوقود جامد والتخفيض الكبير في المساعدات. وفي اليمن، فيه 1.8 مليون شخص في المناطق اللي اتقيّمت بيواجهوا جوع على مستوى الطوارئ، بعد ما كانوا 1.6 مليون.",
+   "why_eg": [
+    "الآية بتوصف المتقين المحسنين بإن ﴿وَفِيٓ أَمۡوَٰلِهِمۡ حَقّٞ لِّلسَّآئِلِ وَٱلۡمَحۡرُومِ﴾، والمختصر بيوضح إن الحق ده «يتطوّعون به» «للسائل من الناس، وللذي لا يسألهم، ممن حرم الرزق لأي سبب كان». الآية مش بتتكلم عن التقرير ده، لكنها بتفتح سؤال لكل واحد فينا: هل أنا شايف إن في اللي عندي حق للمحتاجين، حتى اللي مبيطلبوش؟",
+    "الآية بتوصف المتقين المحسنين بإن ﴿وَفِيٓ أَمۡوَٰلِهِمۡ حَقّٞ لِّلسَّآئِلِ وَٱلۡمَحۡرُومِ﴾، والمختصر بيوضح إن الحق ده «يتطوّعون به» «للسائل من الناس، وللذي لا يسألهم، ممن حرم الرزق لأي سبب كان». الآية مش بتتكلم عن التقرير ده، لكنها بتفتح سؤال لكل واحد فينا: هل أنا شايفة إن في اللي عندي حق للمحتاجين، حتى اللي مبيطلبوش؟"
+   ],
+   "prompts_eg": [
+    [
+     "إمتى آخر مرة شاركت حاجة كنت محتاجها أو بحبها بجد، مش بس اللي فاض عني؟",
+     "إمتى آخر مرة شاركت حاجة كنت محتاجةها أو بحبها بجد، مش بس اللي فاض عني؟"
+    ],
+    "مين حواليا ممكن يكون محتاج بس مكسوف يطلب، وإزاي أخد بالي منه من غير ما أحرجه؟",
+    "طريقتي في الصرف وفي رمي الأكل بتتغير إزاي لما أفتكر إن اللي في إيدي أمانة من ربنا؟"
+   ],
+   "step_eg": [
+    "اقرا الآيات من 15 لـ19 من سورة الذاريات، وادعي لكل اللي جعانين النهارده، واتصدق في السر بأكل أو فلوس لحد محتاج.",
+    "اقري الآيات من 15 لـ19 من سورة الذاريات، وادعي لكل اللي جعانين النهارده، واتصدقي في السر بأكل أو فلوس لحد محتاج."
+   ],
+   "sources": [
+    {
+     "name": "AP via PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/world/un-warns-hunger-will-deepen-in-the-middle-east-as-war-fuel-costs-and-aid-cuts-collide"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/11/28/yemen-governmen-forces-hit-houthi-positions-as-un-warns-of-hunger-crisis"
+    }
+   ]
+  },
+  {
    "date": "2026-11-28",
    "ayah": "59:18",
    "title_en": "Egypt: fuel tanker fire on Cairo's Ring Road kills 31 at rush hour",
